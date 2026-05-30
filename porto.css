@@ -1,0 +1,363 @@
+/* Reset & Base - Tema Merah Putih */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #fff5f5 0%, #ffffff 50%, #fff0f0 100%);
+    color: #2d1a1a;
+    line-height: 1.5;
+    padding: 2rem 1.5rem;
+}
+
+.navbar {
+    background: white;
+    box-shadow: 0 2px 15px rgba(220, 38, 38, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #fee2e2;
+}
+
+.nav-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* Warna Tema */
+:root {
+    --merah-primary: #dc2626;
+    --merah-secondary: #b91c1c;
+    --merah-terang: #fee2e2;
+    --merah-gelap: #991b1b;
+    --putih: #ffffff;
+    --putih-abu: #fef2f2;
+    --abu-merah: #fce7e7;
+}
+
+/* Hero / Header dengan tema merah putih */
+.hero {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 1rem 0 0.5rem;
+    position: relative;
+}
+
+.hero-badge {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.red-dot {
+    width: 12px;
+    height: 12px;
+    background: #dc2626;
+    border-radius: 50%;
+    display: inline-block;
+    animation: pulse 2s infinite;
+}
+
+.white-dot {
+    width: 12px;
+    height: 12px;
+    background: #b91c1c;
+    border-radius: 50%;
+    display: inline-block;
+    animation: pulse 2s infinite 0.3s;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.5; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.2); }
+    100% { opacity: 0.5; transform: scale(1); }
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    background: linear-gradient(145deg, #b91c1c, #dc2626, #991b1b);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    letter-spacing: -0.02em;
+}
+
+.red-text {
+    color: #dc2626;
+    background: none;
+    -webkit-background-clip: unset;
+    background-clip: unset;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #7f1a1a;
+    margin-top: 0.5rem;
+    font-weight: 500;
+    border-bottom: 3px solid #dc2626;
+    display: inline-block;
+    padding-bottom: 0.4rem;
+}
+
+/* Section Umum */
+.section {
+    background: var(--putih);
+    border-radius: 2rem;
+    padding: 2rem 2rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 15px 35px rgba(220, 38, 38, 0.08), 0 5px 12px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s;
+    border: 1px solid #fee2e2;
+}
+
+.section:hover {
+    box-shadow: 0 22px 40px rgba(220, 38, 38, 0.12);
+    transform: translateY(-3px);
+    border-color: #fecaca;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.section-header i {
+    font-size: 2rem;
+    color: #dc2626;
+}
+
+.section-header h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #991b1b;
+    letter-spacing: -0.3px;
+}
+
+.header-line {
+    flex: 1;
+    height: 3px;
+    background: linear-gradient(90deg, #dc2626, #fee2e2, #dc2626);
+    margin-left: 1rem;
+    border-radius: 3px;
+}
+
+/* Grid Aktivitas */
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.8rem;
+}
+
+.activity-card {
+    background: var(--putih-abu);
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+    display: flex;
+    gap: 1.2rem;
+    align-items: flex-start;
+    transition: all 0.25s;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.05);
+    border: 1px solid #fecaca;
+}
+
+.activity-card:hover {
+    border-color: #dc2626;
+    box-shadow: 0 12px 22px rgba(220, 38, 38, 0.1);
+    transform: translateY(-2px);
+    background: white;
+}
+
+.activity-icon {
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.7rem;
+}
+
+.red-bg-light {
+    background: linear-gradient(145deg, #fee2e2, #fecaca);
+    color: #b91c1c;
+}
+
+.activity-content h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+    color: #7f1a1a;
+}
+
+.activity-date {
+    font-size: 0.8rem;
+    color: #b45353;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.activity-date i {
+    font-size: 0.75rem;
+    color: #dc2626;
+}
+
+.activity-desc {
+    font-size: 0.9rem;
+    color: #5c3a3a;
+    line-height: 1.45;
+}
+
+/* Grid Sertifikat */
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.certificate-card {
+    background: var(--putih-abu);
+    border-radius: 1.3rem;
+    padding: 1.3rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    transition: all 0.2s;
+    border: 1px solid #fecaca;
+    box-shadow: 0 4px 10px rgba(220, 38, 38, 0.03);
+}
+
+.certificate-card:hover {
+    border-color: #dc2626;
+    background: white;
+    box-shadow: 0 12px 20px rgba(220, 38, 38, 0.08);
+    transform: translateY(-2px);
+}
+
+.certificate-icon {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+}
+
+.certificate-info h3 {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: #7f1a1a;
+    margin-bottom: 0.2rem;
+}
+
+.cert-issuer {
+    font-size: 0.85rem;
+    color: #b45353;
+    font-weight: 500;
+    margin-bottom: 0.15rem;
+}
+
+.cert-date {
+    font-size: 0.75rem;
+    color: #b56767;
+    margin-bottom: 0.4rem;
+}
+
+.cert-badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.2rem 0.7rem;
+    border-radius: 20px;
+    letter-spacing: 0.3px;
+}
+
+.red-badge {
+    background: #dc2626;
+    color: white;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1.2rem 0;
+    font-size: 0.85rem;
+    color: #b45353;
+}
+
+.footer-line {
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #dc2626, #fee2e2);
+    margin: 0 auto 1rem auto;
+    border-radius: 3px;
+}
+
+.footer .red-text {
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    body {
+        padding: 1rem;
+    }
+    .section {
+        padding: 1.5rem;
+    }
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    .activity-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .activity-icon {
+        margin-bottom: 0.5rem;
+    }
+    .certificate-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .section-header {
+        flex-wrap: wrap;
+    }
+    .header-line {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .activities-grid, .certificates-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero h1 {
+        font-size: 1.9rem;
+    }
+    .section-header h2 {
+        font-size: 1.5rem;
+    }
+}
